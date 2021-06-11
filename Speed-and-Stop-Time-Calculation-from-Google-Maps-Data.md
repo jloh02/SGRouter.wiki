@@ -1,13 +1,15 @@
 ## Problem
+
 [[images/f1.png]]
 
 ## Solution
 Let the 2 known points be A and B.
 To solve for a and b for point A:
+
 [[images/f2.png]]
 
-
 Substitution of `b` into original eqn for point B:
+
 [[images/f3.png]]
 
 To find `b`, substitute `a` back into the equation for `b`
@@ -26,10 +28,12 @@ b = stopTime = 0.2235337...
 
 ### Error Handling
 If any of the 2 data points return "null", only one data point can be used. To handle this, the stopTime (b) is assumed to be a default value.
+
 [[images/f4.png]]
 
 ## Coding
 ### Final Equations
+
 [[images/f5.png]]
 
 ### Optimization
