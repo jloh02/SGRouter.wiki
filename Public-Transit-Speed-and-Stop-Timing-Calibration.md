@@ -6,11 +6,15 @@ For each source-destination pair, a route using only a specific bus/train servic
 
 ## Obtaining both speed and stop time
 To get another set of variables, the polyline can be used. A point along the polyline located at the 95% mark of the initial route can be used as the destination. A query can then be made to the Direction API from the source to this 2nd destination, ensuring the same service is used. 
-The mathematical calculation can be found [here](./Bus-Train-Stop-Time-Speed-Calculations.md)
+
+![https://github.com/jloh02/SGRouter/docs/graph_builder_service/calib_1.png]
+
+The mathematical calculation can be found [here](./Speed-and-Stop-Time-Calculation-from-Google-Maps-Data)
 
 ## Exception handling
 If the API returns a route not using the same service, or there is no difference in number of stops taken (ie the same destination node was used), the destination can be changed to 90% of the initial route, decreasing the percentage in increments of 5% until 50%. After 50%, the variables are significantly smaller, making timings more volatile, hence, reducing precision.
 
+![https://github.com/jloh02/SGRouter/docs/graph_builder_service/calib_2.png]
 
 The 3-5 data points found are then averaged to increase accuracy. In the event that mathematically invalid values are returned, default values retrieved from the config file are used.
 

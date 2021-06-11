@@ -1,8 +1,9 @@
-# Train (MRT and LRT) Graph Building
 Since LTA does not directly provide train data, the only data regarding trains publicly given is via the [Datamall Geospatial](https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html#Geospatial) API. Using [GeoTools](https://www.geotools.org/) and its SHP parser, the `TrainStations` and `TrainExits` features can be processed.
 
 ## Linear Train Vertex Creation
 In Singapore, all train stations are given an ID (e.g. CC15). The first 2 letters indicate the line, while the following number indicate the stop sequence. Numbers are sometimes omitted due to cancelled stations. Assuming each MRT line is a straight line with no branches or loops, vertices can be created similar to that of bus stops. 
+
+![https://github.com/jloh02/SGRouter/docs/graph_builder_service/train_map.png]
 
 Such exceptions are ignored in this process using the 2 regexes in `application.yml`
 ```yaml
