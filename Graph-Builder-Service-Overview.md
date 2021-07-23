@@ -10,11 +10,11 @@ However, this led to greater code execution times as the exponentially increased
 Note: All distances used are in km, while timings are in minutes. As such, speeds are in km/min
 
 ## Configuration File
-The `application.yml` config file stores hard coded values. This includes: default speed/stop times and exceptions to linear vertex creation in Train Graph Building.
+The `application.yml` config file stores hard coded values. This includes: default speed/stop times and exceptions to linear edge creation in Train Graph Building.
 
 ## Process Description
 - Public transit speed and stop timing calibration
 - Bus graph building
 - Train graph building
-- Forming vertices between bus stops and train stations
+- Forming edges between bus stops and train stations
 - Uploading DB to Cloud Storage
