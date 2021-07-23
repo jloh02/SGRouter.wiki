@@ -1,7 +1,11 @@
 ## Overview
-The graph was created for timing efficiency rather than memory efficiency. Each node on a service is connected to all nodes. During routing, this allows for simpler reduced data processing by querying the vertex database table for services that are not the same as the previous one.
+The graph was created for timing efficiency. Since the complexity of Dijkstra is `V + E log V`, it makes sense to reduce the number of edges. 
 
+Initially, the intended graph was to connect each node to all nodes on the service in order to increase pruning of edges.
 [[images/rainbow.png]]
+
+However, this led to greater code execution times as the exponentially increased number of edges could not justify the increased rate of pruning.
+[[images/line.png]]
 
 Note: All distances used are in km, while timings are in minutes. As such, speeds are in km/min
 
