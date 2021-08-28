@@ -13,7 +13,7 @@ Note: All distances used are in km, while timings are in minutes. As such, speed
 The `application.yml` config file stores hard coded values. This includes: default speed/stop times and exceptions to linear edge creation in Train Graph Building.
 
 ## Process Description
-- Public transit speed and stop timing calibration
-- Bus & Train graph building (Concurrent)
-- Forming edges between bus stops and train stations
-- Uploading DB to Cloud Storage
+- [Public transit speed and stop timing calibration](./Public-Transit-Speed-and-Stop-Timing-Calibration)
+- [Bus](./Bus-Graph-Building) & [Train](./Train-Graph-Building) graph building (Concurrent)
+- Forming edges between bus stops and train stations (Interchanges)
+- Uploading DB to GCP Cloud Storage
