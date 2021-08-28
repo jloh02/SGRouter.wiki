@@ -14,7 +14,6 @@ The `application.yml` config file stores hard coded values. This includes: defau
 
 ## Process Description
 - Public transit speed and stop timing calibration
-- Bus graph building
-- Train graph building
+- Bus & Train graph building (Concurrent)
 - Forming edges between bus stops and train stations
 - Uploading DB to Cloud Storage

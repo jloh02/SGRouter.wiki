@@ -69,7 +69,7 @@ Due to the above restrictions, the following modifications were made
 ### Adjacency List
 - Adjacency lists were retrieved using an SQL statement: 
 ```sql
-SELECT * FROM vertex WHERE src=current_node AND service<>previous_service
+SELECT * FROM edge WHERE src=current_node AND service<>previous_service
 ```
 
 ### Visited
